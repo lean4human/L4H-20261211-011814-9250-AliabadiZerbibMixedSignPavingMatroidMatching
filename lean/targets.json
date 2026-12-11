@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-011814-9250-AliabadiZerbibMixedSignPavingMatroidMatching",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $(G,+)$ be an abelian group with identity $0$. Let $M,N$ be finite loopless matroids with ground sets $E(M),E(N)\\subseteq G$ and common rank $n>0$. Suppose $N$ is paving and\n$$\n|E(M)|=|E(N)|=n+1<p(G).\n$$\nHere $p(G)$ denotes the least cardinality of a nonzero subgroup of $G$, so the strict inequality means that every nonzero subgroup has more than $n+1$ elements.\n\nPut $S=E(M)+E(N)$ and $D=E(M)\\cup E(N)\\cup S\\cup\\{0\\}$. Assume there is a total order $\\preceq$ on $D$ compatible with addition in the sense described below, such that each of $E(M)$ and $E(N)$ contains at least one positive element and at least one negative element. Assume also that\n$$\n\\max_{\\preceq} E(M)\\notin S.\n$$\nMust $M$ be matched to $N$? Equivalently, for every ordered basis $(a_1,\\ldots,a_n)$ of $M$, must there exist an ordered basis $(b_1,\\ldots,b_n)$ of $N$ satisfying\n$$\na_i+b_i\\notin E(M)\\qquad(1\\le i\\le n)?\n$$",
+          "title": "Matching to a paving matroid with mixed-sign ground sets (Aliabadi–Zerbib, Question 2.12)",
+          "value": "Determine whether the matroid matching criterion for paving targets of ground size one greater than their common rank extends to ground sets containing both signs under a compatible order and the maximum exclusion hypothesis."
+        },
+        "zh": {
+          "statement": "设 $(G,+)$ 为单位元为 $0$ 的阿贝尔群，$M,N$ 为基集 $E(M),E(N)\\subseteq G$ 的有限无自环拟阵，具有相同的正秩 $n>0$。假设 $N$ 为铺砌拟阵，且\n$$\n|E(M)|=|E(N)|=n+1<p(G).\n$$\n其中 $p(G)$ 为 $G$ 的非零子群的最小基数，严格不等式表示每个非零子群的元素个数均大于 $n+1$。\n\n记 $S=E(M)+E(N)$，$D=E(M)\\cup E(N)\\cup S\\cup\\{0\\}$。假设 $D$ 上存在与加法相容的全序 $\\preceq$（定义见下文），使得 $E(M)$ 与 $E(N)$ 各自至少含有一个正元素和一个负元素。并且假设\n$$\n\\max_{\\preceq} E(M)\\notin S.\n$$\n问 $M$ 是否必能匹配到 $N$？也就是说，对于 $M$ 的每一组有序基 $(a_1,\\ldots,a_n)$，是否总存在 $N$ 的一组有序基 $(b_1,\\ldots,b_n)$，使得\n$$\na_i+b_i\\notin E(M)\\qquad(1\\le i\\le n)?\n$$",
+          "title": "正负元素混合的基集之间的铺砌拟阵匹配（Aliabadi–Zerbib，问题 2.12）",
+          "value": "确定具有相容全序、基集大小均为共同秩加一且满足最大元素避开和集条件的铺砌目标匹配结论，是否能够推广到两边基集各含正元素和负元素的情形。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mohsen Aliabadi",
+          "Shira Zerbib"
+        ],
+        "locator": "Matchings in matroids over abelian groups, arXiv version three dated 13 February 2024, Section 2, Question 2.12, page 6, read with Theorem 2.11 on pages 5–6, Definition 1.3 on page 2, and Section 3.4 on page 10.",
+        "path": "README.md",
+        "prior_credit": "The question is posed by Mohsen Aliabadi and Shira Zerbib. They prove the same-sign result in Theorem 2.11 and state its negative counterpart immediately before Question 2.12.",
+        "revision": "ad7f7e15ee7183698b94f9a8d4d446511f4e7c26",
+        "sha256": "a7ebfed257cd8b97175abd20f194d0b302ee47a5957aeb1ebe48a8b85126ecbe"
+      },
+      "state": "preparing",
+      "target_digest": "3d15a3198e3c1455205418a274ac91528044b70a62b07d87f190f54dd86c7e73"
+    }
+  }
 }
