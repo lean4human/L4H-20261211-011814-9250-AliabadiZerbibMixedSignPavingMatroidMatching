@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The group may be infinite. Finiteness refers to the matroid ground sets used to form ranks and ordered bases.",
+      "clause": "matroid-domain",
+      "conclusion": "The predicates select the pairs to which the matching assertion applies and preserve the roles of source and target.",
+      "definitions": "A matroid over the group has a ground set contained in that carrier. Looplessness says that every ground singleton is independent.",
+      "dependencies": "The encoding uses the Mathlib additive commutative group and matroid interfaces to express the definitions from page 2.",
+      "hypotheses": "Finiteness and looplessness are imposed separately on both matroids, as in the standing conventions of Section 1.2.",
+      "nonvacuity": "Finite loopless rank-two matroids on three integers each furnish instances of these domain conditions.",
+      "quantifiers": "The proposition ranges over every abelian additive group and every pair of matroids over its carrier.",
+      "scope_and_credit": "Mohsen Aliabadi and Shira Zerbib give these standing conventions in Section 1.2 of the source paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The strict comparison excludes equal finite sizes. On the integers every nonzero subgroup is infinite and satisfies the bound.",
+      "clause": "rank-size-subgroups",
+      "conclusion": "These premises restrict the matching claim to the exact size and subgroup regime inherited from Theorem 2.11.",
+      "definitions": "Extended rank and extended cardinality give the ordinary finite values for both matroids. The bottom subgroup consists of zero alone.",
+      "dependencies": "The group bound from Section 1.2 is used in Theorem 2.11. Extended cardinality handles both finite and infinite subgroup sizes.",
+      "hypotheses": "Each ground set has exactly one more element than the common rank, and this size is strictly below the cardinality of each nonzero subgroup.",
+      "nonvacuity": "The usual integer group with rank two and ground sets of size three meets the size and subgroup premises.",
+      "quantifiers": "Both matroids share one positive rank. The strict subgroup bound is checked for every nontrivial additive subgroup.",
+      "scope_and_credit": "The original authors impose this size regime in Theorem 2.11, which Question 2.12 expressly invokes.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At rank one the test selects the empty set. At rank two it selects the singletons, which are independent by looplessness.",
+      "clause": "paving",
+      "conclusion": "Paving is a hypothesis on the target of the matching assertion, with independence taken in that target matroid.",
+      "definitions": "In finite positive rank, adding one to a subset cardinality and comparing it with the target rank gives exactly the paving test.",
+      "dependencies": "Section 1.2 defines paving by independence of the subsets of size one less than the rank, and Theorem 2.11 uses that definition.",
+      "hypotheses": "The target matroid satisfies this condition on its own ground set. The source matroid is subject to the standing matroid conventions.",
+      "nonvacuity": "A rank-two matroid whose two parallel classes have sizes one and two satisfies the paving premise on a three-element ground set.",
+      "quantifiers": "The independence test ranges over every subset of the target ground set at the specified cardinality.",
+      "scope_and_credit": "Theorem 2.11 assumes paving of the target matroid. The authors separately ask about sparse paving in Question 2.10.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If a sum coincides with a ground element or with zero, the union contains the same element with its single group identity.",
+      "clause": "sumset-and-order-domain",
+      "conclusion": "The domain contains all elements compared in the sign and maximum tests and supplies the domain for the order hypotheses.",
+      "definitions": "The comparison domain is the union of both ground sets, all cross sums and the additive identity.",
+      "dependencies": "The order domain comes from Theorem 2.11 on pages 5 and 6. The sumset agrees with the definition in Section 3.6.",
+      "hypotheses": "The two ground sets and their cross sums all consist of group elements, so their union with zero lies in the common group.",
+      "nonvacuity": "The domain is finite for finite ground sets and always contains the zero used in the strict sign comparisons.",
+      "quantifiers": "A sumset element is present exactly when it has witnesses in the source ground set and the target ground set.",
+      "scope_and_credit": "Theorem 2.11 supplies this union and Question 2.12 changes the sign hypothesis on it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The finite domain can fail to contain an arbitrary translate. Comparison after translation is required when both translates are in the domain.",
+      "clause": "compatible-total-order",
+      "conclusion": "The implication formulation yields the authors’ assertion for any instance admitting a qualifying order, since the matching conclusion is independent of the chosen order.",
+      "definitions": "Reflexivity, antisymmetry, transitivity and comparability give a total order on the domain. Translation preserves weak comparison wherever both translated values can be compared there.",
+      "dependencies": "Section 3.4 on page 10 describes a compatible order on a subset. The Lean relation represents that restricted order.",
+      "hypotheses": "The translation law assumes that the two original elements, the translating element and both resulting elements belong to the domain.",
+      "nonvacuity": "The restriction of the usual order on the integers gives all the stated order laws on the finite union.",
+      "quantifiers": "The relation ranges over pairs of group elements. Each order law quantifies over comparison inputs in the displayed domain.",
+      "scope_and_credit": "The order is the one in Aliabadi and Zerbib’s Theorem 2.11, with its subset interpretation stated explicitly in the frozen manuscript.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The strict comparisons exclude zero as a sign witness. A zero in the source ground set is allowed by these four hypotheses.",
+      "clause": "both-signs",
+      "conclusion": "This is the replacement of the same-sign hypothesis that defines the affirmative assertion of Question 2.12.",
+      "definitions": "Strict sign is a weak comparison with the additive identity together with inequality to that identity.",
+      "dependencies": "The signs use Section 3.4 and the specific mixed-sign condition is stated in Question 2.12.",
+      "hypotheses": "Each ground set contains elements of both signs for the same order used in the compatibility and maximum conditions.",
+      "nonvacuity": "Each of the integer sets consisting of negative one, one and three and of negative two, five and six contains both signs.",
+      "quantifiers": "Four existential hypotheses give separately a positive and a negative witness in each of the two ground sets.",
+      "scope_and_credit": "Mohsen Aliabadi and Shira Zerbib independently pose the mixed-sign question on page 6 of the fixed paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The source ground set is nonempty by its size. If zero were in the target ground set, adding zero to the maximum would violate this premise.",
+      "clause": "maximum-outside-sumset",
+      "conclusion": "This inherited hypothesis is sufficient for the formulation of the question with the maximum convention of Theorem 2.11.",
+      "definitions": "Maximum combines ground membership and a universal weak comparison. Exclusion tests that maximum against the cross-sum set.",
+      "dependencies": "The side condition is inherited from Theorem 2.11. Reversing the order exchanges maximum and minimum and reverses both strict signs.",
+      "hypotheses": "The same maximum is required to lie outside the set of all sums of a source element with a target element.",
+      "nonvacuity": "For the audited integer example the source maximum is three. The computed cross sums omit three, so the premise can hold with mixed signs.",
+      "quantifiers": "The condition specifies a source ground element above every source ground element in the chosen total order.",
+      "scope_and_credit": "The authors state the negative minimum convention immediately before Question 2.12. The frozen statement follows the theorem’s maximum convention.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An enumeration of length zero cannot enumerate a basis in positive rank. The condition on sums includes elements outside the chosen basis but inside the source ground set.",
+      "clause": "ordered-basis-matching",
+      "conclusion": "Each corresponding pair has sum outside the entire source ground set. The target asserts universal matchability of the source to the target.",
+      "definitions": "An injective map from a finite index set whose range is a basis encodes a listing of that basis. The shared index size equals the common rank whenever the source basis premise holds.",
+      "dependencies": "The ordered-basis condition is precisely the two parts of Definition 1.3 on page 2.",
+      "hypotheses": "The claimed target basis must have the same number of elements as the given source basis, and its coordinatewise sums are computed in the group.",
+      "nonvacuity": "Both ordered basis predicates have realizations in the audited rank-two integer instance, so the matching quantifiers test actual source and target bases.",
+      "quantifiers": "Every injectively enumerated source basis is tested. An injectively enumerated target basis may be chosen for that source basis, followed by a check of every coordinate.",
+      "scope_and_credit": "Aliabadi and Zerbib define this direction of matching. The deposited target states the affirmative side of their open question for formal verification.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "be14e18262a1441a88cd98c7cd3a6657ff7e814751684d3c08d4b447e2673946",
+  "repository": "lean4human/L4H-20261211-011814-9250-AliabadiZerbibMixedSignPavingMatroidMatching",
+  "reviewer_operation": "site-review-enir8cJWfokjgo5OoTYKb1v2yUpT92RGbLGRGZ9hx2A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript and Lean target encode the complete affirmative reading of Question 2.12 in arXiv version three. Section 1.2 and Definition 1.3 specify the group, matroids, positive common rank and matching. Theorem 2.11 supplies the exact ground sizes, strict subgroup bound, paving target, compatible order and source maximum exclusion. The separately numbered question replaces its same-sign hypothesis with a positive and a negative witness in each ground set. The order assumptions use Section 3.4 on the indicated finite domain. Each ordered source basis has the claimed existential target basis and every paired sum must avoid the entire source ground set.",
+  "source_digest": "a7ebfed257cd8b97175abd20f194d0b302ee47a5957aeb1ebe48a8b85126ecbe",
+  "target_id": "proposition"
+}
