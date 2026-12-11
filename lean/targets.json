@@ -24,6 +24,30 @@
           "value": "确定具有相容全序、基集大小均为共同秩加一且满足最大元素避开和集条件的铺砌目标匹配结论，是否能够推广到两边基集各含正元素和负元素的情形。"
         }
       },
+      "review": {
+        "boundary_cases": "The compatibility condition covers translations whose comparison stays within its domain. Rank one selects the empty set in the paving test. The maximum exclusion entails that the target ground set excludes zero.",
+        "correspondence": {
+          "conclusion": "Every ordered source basis must admit an ordered target basis such that the coordinatewise sums avoid the entire source ground set.",
+          "correspondence": "Finite ranks and ground cardinalities encode the displayed equality and the subgroup bound. The conditional on a qualifying order expresses existence of that order as a sufficient hypothesis because the conclusion does not depend on the relation.",
+          "definitions": "Section 1.2 supplies finite loopless matroids over the group, rank, paving and ordered-basis matching. Section 3.4 supplies the total order and strict sign conventions.",
+          "hypotheses": "The target keeps the common positive rank, both ground sizes exactly one above rank, the strict bound on every nonzero subgroup, a paving target and the compatible order with the source maximum outside the sumset. Each ground set contains both signs.",
+          "reviewer": "site-review-enir8cJWfokjgo5OoTYKb1v2yUpT92RGbLGRGZ9hx2A",
+          "scope": "The target formalizes the affirmative assertion of the independently numbered Question 2.12, retaining the maximum condition of Theorem 2.11 and the standing conventions of Definition 1.3.",
+          "source_statement": "Question 2.12 on page 6 of arXiv version three asks whether Theorem 2.11 remains true when each ground set contains elements of both signs."
+        },
+        "dependencies": "The formal statement imports Mathlib. Its source dependencies are Section 1.2, Definition 1.3, Theorem 2.11 and Section 3.4 of the fixed paper.",
+        "domains": "The domain comprises abelian additive groups and pairs of finite loopless matroids whose ground sets lie in the group. The compared elements lie in the union of the ground sets, their cross sums and zero.",
+        "evidence": {
+          "audit_sha256": "50e89ea10f5b492fdab7f6a53703d69f3ea021985084908bd008f25a42f48a97",
+          "owner_pull_request": 1,
+          "proposal_sha256": "be14e18262a1441a88cd98c7cd3a6657ff7e814751684d3c08d4b447e2673946"
+        },
+        "nonvacuity": "The usual integer order allows both signs in each ground set. Rank-two examples with three elements per ground set meet the subgroup bound and can meet the source maximum exclusion.",
+        "preparer": "site-publication-ad7f7e15ee7183698b94f9a8d4d446511f4e7c26",
+        "reviewer": "site-review-enir8cJWfokjgo5OoTYKb1v2yUpT92RGbLGRGZ9hx2A",
+        "source_sha256": "a7ebfed257cd8b97175abd20f194d0b302ee47a5957aeb1ebe48a8b85126ecbe",
+        "target_digest": "3d15a3198e3c1455205418a274ac91528044b70a62b07d87f190f54dd86c7e73"
+      },
       "source": {
         "authors": [
           "Mohsen Aliabadi",
@@ -35,7 +59,7 @@
         "revision": "ad7f7e15ee7183698b94f9a8d4d446511f4e7c26",
         "sha256": "a7ebfed257cd8b97175abd20f194d0b302ee47a5957aeb1ebe48a8b85126ecbe"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3d15a3198e3c1455205418a274ac91528044b70a62b07d87f190f54dd86c7e73"
     }
   }
